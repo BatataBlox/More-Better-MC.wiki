@@ -1,0 +1,1 @@
+* [Documentação de configuração](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Documentation) - The numbers, Mason, what do they mean?!
